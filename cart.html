@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Корзина — Feyzyy's Exchange</title>
+  <link rel="stylesheet" href="./css/style.css">
+
+
+
+  <!-- Твой основной стиль (оставляем, не меняем) -->
+  <link rel="stylesheet" href="./css/style.css">
+
+  <!-- Наш стиль для корзины / модалки (дополняет твой дизайн) -->
+
+</head>
+<body>
+    <body class="fy-cart-page">
+
+  <!-- Шапка: можно скопировать из твоего index (если хочешь — вставь ту же шапку) -->
+  <header class="header">
+    <div class="container header-flex">
+      <div class="logo">
+        <img src="./css/img/Group 1.svg" alt="Логотип" class="logo-img">
+        <span>Feyzyy's Exchange</span>
+      </div>
+      <ul class="header-nav">
+        <li class="header-nav__item"><a href="index.html" class="header-nav__link">Главная</a></li>
+        <li class="header-nav__item"><a href="#catalog" class="header-nav__link">Каталог</a></li>
+        <li class="header-nav__item"><a href="#contacts" class="header-nav__link">Контакты</a></li>
+        <li class="header-nav__item"><a href="cart.html" class="header-nav__link">🛒 Корзина (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main style="padding-top:110px;">
+    <section class="catalog" style="padding-top: 20px; padding-bottom: 80px;">
+      <div class="container">
+        <h2>Ваша корзина</h2>
+
+        <div id="fy-cart-root">
+          <!-- Сюда JS выведет список товаров -->
+          <div id="fy-cart-empty" style="color:#bdbdbd;padding:30px;text-align:center">Загрузка корзины...</div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Модальное окно и скрипт подключаются через cart.js -->
+  <script src="./js/cart.js" defer></script>
+</body>
+</html>
